@@ -1,6 +1,6 @@
 {
   "name": "@justdb/pi-models-respect",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Keep your model list tidy: for providers with an explicit models list in models.json, only those models stay visible. A pi package.",
   "keywords": [
     "pi",
