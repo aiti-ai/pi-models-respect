@@ -25,7 +25,7 @@ This package fills that gap without changing how pi resolves providers.
 ## Install
 
 ```sh
-pi install npm:@justdb/pi-models-respect
+pi install npm:@aiti-ai/pi-models-respect
 ```
 
 Or point pi at this repository directly:

@@ -22,7 +22,7 @@ pi 的 `models.json` 是追加式语义：内置 provider 保留完整 catalog�
 ## 安装
 
 ```sh
-pi install npm:@justdb/pi-models-respect
+pi install npm:@aiti-ai/pi-models-respect
 ```
 
 或者直接指向本仓库：
